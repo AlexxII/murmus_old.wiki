@@ -1,3 +1,5 @@
-Welcome to the murmus_old wiki!
-|1|2|3|
-|4|5|6
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
